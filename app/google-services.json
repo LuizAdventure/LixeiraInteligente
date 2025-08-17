@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "222388597439",
+    "project_id": "ecoforge-43436",
+    "storage_bucket": "ecoforge-43436.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:222388597439:android:c037ae5abb4b45b480cc0a",
+        "android_client_info": {
+          "package_name": "com.company.lixeiraInteligente"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzsaIL499VUJ7SNX6LpqhVwRr3q6xZwmg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
